@@ -21,7 +21,7 @@ I build web applications with **Java, Spring, Angular, JavaScript and Python**. 
 - **Internships:** OCLITS (Oracle APEX), PTCL (networking)
 
 ### 🎓 Education
-- **MSc Information Technology**, TH OWL – Technische Hochschule Ostwestfalen-Lippe (since 2023)
+- **MSc Information Technology**, TH OWL – Technische Hochschule Ostwestfalen-Lippe (since 2024)
 - **BE Telecommunication Engineering**, Mehran University of Engineering & Technology, Pakistan
 
 ### 📂 Projects
