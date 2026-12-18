@@ -14,7 +14,7 @@ I build web applications with **Java, Spring, Angular, JavaScript and Python**. 
 | Languages | Java, JavaScript, TypeScript, Python, SQL, PL/SQL |
 | Web & backend | Spring Boot, Spring Security, Hibernate / JPA, Angular, HTML, CSS, REST APIs |
 | Databases | PostgreSQL (Supabase), Oracle / Oracle APEX |
-| Tools & cloud | Git, GitHub Actions, JUnit, Maven, Flyway, Vercel, Huawei Cloud, VS Code |
+| Tools | Git, GitHub Actions, JUnit, Maven, Flyway, Vercel, Huawei Cloud, VS Code |
 
 ### 💼 Experience
 - **Junior Software Developer**, Sapphire Consulting Services, Karachi (09/2022 – 09/2023): Java/Spring back ends, Angular front ends
