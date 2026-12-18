@@ -17,7 +17,7 @@ I build web applications with **Java, Spring, Angular, JavaScript and Python**. 
 | Tools & cloud | Git, GitHub Actions, JUnit, Maven, Flyway, Vercel, Huawei Cloud, VS Code |
 
 ### 💼 Experience
-- **Trainee Consultant (Software Development)**, Sapphire Consulting Services (≈1 year): Java/Spring back ends, Angular front ends
+- **Junior Software Developer** (started as Trainee Consultant), Sapphire Consulting Services, Karachi (09/2022 – 09/2023): Java/Spring back ends, Angular front ends
 - **Internships:** OCLITS (Oracle APEX), PTCL (networking)
 
 ### 🎓 Education
