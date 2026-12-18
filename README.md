@@ -1,33 +1,31 @@
 # Hi, I'm Muhammad Moosa Jatoi 👋
 
-**Aspiring Data Engineer** · MSc Information Technology student at **TH OWL, Lemgo (Germany)**
+**Software Developer** · MSc Information Technology student at **TH OWL, Lemgo (Germany)**
 
-I build data pipelines with **Python, SQL, dbt and Databricks**. My background is in software development and telecommunications.
+I build web applications with **Java, Spring, Angular, JavaScript and Python**. Before my master's I worked for a year as a software developer, building back ends and front ends for government and enterprise clients.
 
-🔎 **Open to:** Werkstudent / Working Student roles in Data Engineering & Data Analytics, then Junior Data Engineer roles after graduation. Based in NRW, Germany.
+🔎 **Open to:** Werkstudent / Working Student and Junior Software Developer roles. Based in NRW, Germany.
 
 ---
 
 ### 🛠️ Tech I work with
 | Area | Tools |
 |---|---|
-| Languages | Python, SQL |
-| Cloud & Big Data | Databricks (PySpark, Delta Lake, Jobs, Unity Catalog), Azure Data Factory (coursework) |
-| Tools | Git, GitHub Actions, dbt, DuckDB, Streamlit, VS Code, Jupyter / Conda |
-| Currently learning | DataCamp **Data Engineer** career track |
+| Languages | Java, JavaScript, TypeScript, Python, SQL, PL/SQL |
+| Web & backend | Spring, Hibernate, Angular, HTML, CSS, REST APIs |
+| Databases | PostgreSQL (Supabase), Oracle / Oracle APEX |
+| Tools & cloud | Git, GitHub Actions, Vercel, Huawei Cloud, VS Code |
 
 ### 💼 Experience
-- **Junior Software Developer**, Sapphire Consulting (≈1 year)
-- **Internships:** OCLITS, PTCL
+- **Trainee Consultant (Software Development)**, Sapphire Consulting Services (≈1 year): Java/Spring back ends, Angular front ends
+- **Internships:** OCLITS (Oracle APEX), PTCL (networking)
 
 ### 🎓 Education
 - **MSc Information Technology**, TH OWL – Technische Hochschule Ostwestfalen-Lippe (since 2023)
 - **BE Telecommunication Engineering**, Mehran University of Engineering & Technology, Pakistan
 
 ### 📂 Projects
-**[Autobahn Traffic Pipeline](https://github.com/moosaayoubjatoi/autobahn-traffic-pipeline)**: batch ELT pipeline that collects roadworks, closures and traffic warnings on the autobahns around Ostwestfalen-Lippe every 3 hours. Python, DuckDB, dbt (12 data tests), Streamlit dashboard ([live](https://autobahn-owl.streamlit.app)), scheduled with GitHub Actions.
-
-**[Cheap & Green Power: Germany](https://github.com/moosaayoubjatoi/energy-lakehouse-pipeline)**: Databricks lakehouse (bronze/silver/gold) on German power-market data from SMARD (Bundesnetzagentur): when is electricity cheapest and greenest tomorrow? Scheduled serverless job, PySpark, Delta Lake MERGE with data-quality checks, export via the Databricks SQL API with GitHub Actions, Streamlit page ([live](https://cheap-green-power.streamlit.app)).
+**[A2 Deutsch Trainer](https://github.com/moosaayoubjatoi/a2-deutsch-trainer)** ([live](https://mj-a2-deutsch.vercel.app)) and **[A1 Deutsch Trainer](https://github.com/moosaayoubjatoi/a1-deutsch-trainer)** ([live](https://mj-a1-deutsch.vercel.app)): German vocabulary web apps built from my own notes. Timed questions, spaced repetition, a progress dashboard, user accounts with Supabase (PostgreSQL with row-level security) and an offline mode with a small Python server. Vanilla JavaScript, hosted on Vercel.
 
 ### 🌍 Languages
 English (fluent) · German (A2, currently learning)
